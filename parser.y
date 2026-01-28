@@ -29,13 +29,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/pingcap/tidb/pkg/parser/mysql"
-	"github.com/pingcap/tidb/pkg/parser/ast"
-	"github.com/pingcap/tidb/pkg/parser/opcode"
-	"github.com/pingcap/tidb/pkg/parser/auth"
-	"github.com/pingcap/tidb/pkg/parser/charset"
-	"github.com/pingcap/tidb/pkg/parser/types"
-	"github.com/pingcap/tidb/pkg/parser/duration"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/ast"
+	"github.com/Kalyan-Rubrik/sql-parser/opcode"
+	"github.com/Kalyan-Rubrik/sql-parser/auth"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/types"
+	"github.com/Kalyan-Rubrik/sql-parser/duration"
 )
 %}
 

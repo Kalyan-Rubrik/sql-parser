@@ -23,7 +23,7 @@ import (
 
 	"github.com/pingcap/errors"
 	"github.com/pingcap/log"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
 	"go.uber.org/zap"
 )
 

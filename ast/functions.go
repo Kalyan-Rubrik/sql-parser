@@ -20,8 +20,8 @@ import (
 	"time"
 
 	"github.com/pingcap/errors"
-	"github.com/pingcap/tidb/pkg/parser/format"
-	"github.com/pingcap/tidb/pkg/parser/types"
+	"github.com/Kalyan-Rubrik/sql-parser/format"
+	"github.com/Kalyan-Rubrik/sql-parser/types"
 )
 
 var (

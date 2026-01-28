@@ -20,7 +20,7 @@ import (
 	"fmt"
 
 	"github.com/pingcap/errors"
-	"github.com/pingcap/tidb/pkg/parser/terror"
+	"github.com/Kalyan-Rubrik/sql-parser/terror"
 )
 
 // CheckScrambledPassword check scrambled password received from client.

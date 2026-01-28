@@ -19,8 +19,8 @@ import (
 
 	"github.com/pingcap/errors"
 	"github.com/pingcap/log"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
-	"github.com/pingcap/tidb/pkg/parser/terror"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/terror"
 	"go.uber.org/zap"
 )
 

@@ -18,7 +18,7 @@ import (
 	"testing"
 	"unicode"
 
-	"github.com/pingcap/tidb/pkg/parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
 	requires "github.com/stretchr/testify/require"
 )
 

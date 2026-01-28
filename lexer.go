@@ -20,9 +20,9 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/pingcap/tidb/pkg/parser/charset"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
-	tidbfeature "github.com/pingcap/tidb/pkg/parser/tidb"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
+	tidbfeature "github.com/Kalyan-Rubrik/sql-parser/tidb"
 )
 
 var _ = yyLexer(&Scanner{})

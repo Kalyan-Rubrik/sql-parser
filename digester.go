@@ -23,7 +23,7 @@ import (
 	"unsafe"
 
 	"github.com/pingcap/errors"
-	"github.com/pingcap/tidb/pkg/parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
 )
 
 // Digest stores the fixed length hash value.

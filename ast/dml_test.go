@@ -17,9 +17,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/pingcap/tidb/pkg/parser"
-	. "github.com/pingcap/tidb/pkg/parser/ast"
-	"github.com/pingcap/tidb/pkg/parser/format"
+	"github.com/Kalyan-Rubrik/sql-parser"
+	. "github.com/Kalyan-Rubrik/sql-parser/ast"
+	"github.com/Kalyan-Rubrik/sql-parser/format"
 	"github.com/stretchr/testify/require"
 )
 

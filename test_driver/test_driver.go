@@ -20,10 +20,10 @@ import (
 	"io"
 	"strconv"
 
-	"github.com/pingcap/tidb/pkg/parser/ast"
-	"github.com/pingcap/tidb/pkg/parser/charset"
-	"github.com/pingcap/tidb/pkg/parser/format"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/ast"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/format"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
 )
 
 func init() {

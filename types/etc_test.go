@@ -16,7 +16,7 @@ package types
 import (
 	"testing"
 
-	"github.com/pingcap/tidb/pkg/parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
 	"github.com/stretchr/testify/require"
 )
 

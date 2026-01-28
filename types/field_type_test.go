@@ -17,13 +17,13 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/pingcap/tidb/pkg/parser"
-	"github.com/pingcap/tidb/pkg/parser/ast"
-	"github.com/pingcap/tidb/pkg/parser/charset"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser"
+	"github.com/Kalyan-Rubrik/sql-parser/ast"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
 	// import parser_driver
-	_ "github.com/pingcap/tidb/pkg/parser/test_driver"
-	. "github.com/pingcap/tidb/pkg/parser/types"
+	_ "github.com/Kalyan-Rubrik/sql-parser/test_driver"
+	. "github.com/Kalyan-Rubrik/sql-parser/types"
 	"github.com/stretchr/testify/require"
 )
 

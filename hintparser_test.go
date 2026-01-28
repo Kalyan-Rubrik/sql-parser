@@ -16,9 +16,9 @@ package parser_test
 import (
 	"testing"
 
-	"github.com/pingcap/tidb/pkg/parser"
-	"github.com/pingcap/tidb/pkg/parser/ast"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser"
+	"github.com/Kalyan-Rubrik/sql-parser/ast"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
 	"github.com/stretchr/testify/require"
 )
 

@@ -24,9 +24,9 @@ import (
 	"strings"
 
 	"github.com/pingcap/errors"
-	"github.com/pingcap/tidb/pkg/parser/charset"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
-	"github.com/pingcap/tidb/pkg/parser/types"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/types"
 )
 
 // Kind constants.

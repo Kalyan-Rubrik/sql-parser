@@ -1,4 +1,4 @@
-module github.com/pingcap/tidb/pkg/parser
+module github.com/Kalyan-Rubrik/sql-parser
 
 go 1.24
 

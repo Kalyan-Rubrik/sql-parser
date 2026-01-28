@@ -15,7 +15,7 @@ go_library(
         "encoding_table.go",
         "encoding_utf8.go",
     ],
-    importpath = "github.com/pingcap/tidb/pkg/parser/charset",
+    importpath = "github.com/Kalyan-Rubrik/sql-parser/charset",
     visibility = ["//visibility:public"],
     deps = [
         "//pkg/parser/mysql",

@@ -17,12 +17,12 @@ import (
 	"strings"
 
 	"github.com/pingcap/errors"
-	"github.com/pingcap/tidb/pkg/parser/auth"
-	"github.com/pingcap/tidb/pkg/parser/format"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
-	"github.com/pingcap/tidb/pkg/parser/terror"
-	"github.com/pingcap/tidb/pkg/parser/tidb"
-	"github.com/pingcap/tidb/pkg/parser/types"
+	"github.com/Kalyan-Rubrik/sql-parser/auth"
+	"github.com/Kalyan-Rubrik/sql-parser/format"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/terror"
+	"github.com/Kalyan-Rubrik/sql-parser/tidb"
+	"github.com/Kalyan-Rubrik/sql-parser/types"
 )
 
 var (

@@ -19,7 +19,7 @@ import (
 	"unsafe"
 
 	"github.com/pingcap/errors"
-	"github.com/pingcap/tidb/pkg/parser/util"
+	"github.com/Kalyan-Rubrik/sql-parser/util"
 )
 
 // TableLockType is the type of the table lock.

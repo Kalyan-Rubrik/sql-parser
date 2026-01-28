@@ -18,11 +18,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pingcap/tidb/pkg/parser"
-	. "github.com/pingcap/tidb/pkg/parser/ast"
-	. "github.com/pingcap/tidb/pkg/parser/format"
-	"github.com/pingcap/tidb/pkg/parser/mysql"
-	"github.com/pingcap/tidb/pkg/parser/test_driver"
+	"github.com/Kalyan-Rubrik/sql-parser"
+	. "github.com/Kalyan-Rubrik/sql-parser/ast"
+	. "github.com/Kalyan-Rubrik/sql-parser/format"
+	"github.com/Kalyan-Rubrik/sql-parser/mysql"
+	"github.com/Kalyan-Rubrik/sql-parser/test_driver"
 	"github.com/stretchr/testify/require"
 )
 

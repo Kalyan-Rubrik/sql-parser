@@ -4,7 +4,7 @@ import (
 	io2 "io"
 	"unicode"
 
-	"github.com/pingcap/tidb/pkg/parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
 )
 
 type reader struct {

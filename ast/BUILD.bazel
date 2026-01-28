@@ -17,7 +17,7 @@ go_library(
         "stats.go",
         "util.go",
     ],
-    importpath = "github.com/pingcap/tidb/pkg/parser/ast",
+    importpath = "github.com/Kalyan-Rubrik/sql-parser/ast",
     visibility = ["//visibility:public"],
     deps = [
         "//pkg/parser/auth",

@@ -21,7 +21,7 @@ import (
 	"math"
 	"strconv"
 
-	"github.com/pingcap/tidb/pkg/parser/ast"
+	"github.com/Kalyan-Rubrik/sql-parser/ast"
 )
 
 type yyhintSymType struct {

@@ -6,7 +6,7 @@ go_library(
         "format_yacc.go",
         "main.go",
     ],
-    importpath = "github.com/pingcap/tidb/pkg/parser/goyacc",
+    importpath = "github.com/Kalyan-Rubrik/sql-parser/goyacc",
     visibility = ["//visibility:private"],
     deps = [
         "//pkg/parser/format",

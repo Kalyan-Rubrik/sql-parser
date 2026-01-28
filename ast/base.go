@@ -16,8 +16,8 @@ package ast
 import (
 	"sync"
 
-	"github.com/pingcap/tidb/pkg/parser/charset"
-	"github.com/pingcap/tidb/pkg/parser/types"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/types"
 )
 
 // node is the struct implements Node interface except for Accept method.

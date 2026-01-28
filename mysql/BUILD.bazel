@@ -14,7 +14,7 @@ go_library(
         "type.go",
         "util.go",
     ],
-    importpath = "github.com/pingcap/tidb/pkg/parser/mysql",
+    importpath = "github.com/Kalyan-Rubrik/sql-parser/mysql",
     visibility = ["//visibility:public"],
     deps = [
         "//pkg/parser/format",

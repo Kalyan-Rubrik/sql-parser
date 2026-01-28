@@ -18,7 +18,7 @@ package ast
 import (
 	"testing"
 
-	"github.com/pingcap/tidb/pkg/parser/charset"
+	"github.com/Kalyan-Rubrik/sql-parser/charset"
 	"github.com/stretchr/testify/require"
 )
 
